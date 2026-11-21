@@ -7,7 +7,7 @@ const books = {
         "genre": "Dark Academia, Fiction, Mystery, Classics",
         "pages": "559 pages",
         "summary": "\"Under the influence of their charismatic classics professor, a group of clever, eccentric misfits at an elite New England college discover a way of thinking and living that is a world away from the humdrum existence of their contemporaries. But when they go beyond the boundaries of normal morality they slip gradually from obsession to corruption and betrayal, and at last—inexorably—into evil.\"",
-        "notes": "So I had to read this for class, and let's just say I think it's gotten me out of my reading slump. I didn't have it at first and had to find a copy online until it came in, in which it said that Richard grew up in \"Piano, California,\" and not \"Plano, California.\" Very funny mistake to make when I went to class and we started talking about Plano and not Piano.<br><br>I didn't think I'd really like it at first - Richard just keeps narrating and saying shit about how he longed to be an orphan like the twins. I mocked him and his narration. Now, I've come to love it. I love this group of weirdos bonding over morally questionable acts. I'm almost done and I can't wait to see how this dumpster fire of a friend group turns out in the end!<br><br>Rip Bunny Corcoran, you would've loved ragebaiting"
+        "notes": "So I had to read this for class, and let's just say I think it's gotten me out of my reading slump. I didn't have it at first and had to find a copy online until it came in, in which it said that Richard grew up in \"Piano, California,\" and not \"Plano, California.\" Very funny mistake to make when I went to class and we started talking about Plano and not Piano.<br><br>I didn't think I'd really like it at first - Richard just keeps narrating and saying shit about how he longed to be an orphan like the twins. I mocked him and his narration. Now, I've come to love it. I love this group of weirdos bonding over morally questionable acts. HELLO THE ENDING????? I mean I figured it would be something like that, but still an insane way that things turned out. Please read this so I can yap about it fully without fear of spoiling random people.<br><br>Rip Bunny Corcoran, you would've loved ragebaiting"
     },
     "project hail mary": {
         "title": "Project Hail Mary",
@@ -27,7 +27,7 @@ const books = {
         "genre": "Science Fiction, Cyberpunk, Dystopia, Classics",
         "pages": "268 pages",
         "summary": "\"Case was the sharpest data-thief in the matrix—until he crossed the wrong people and they crippled his nervous system, banishing him from cyberspace. Now a mysterious new employer has recruited him for a last-chance run at an unthinkably powerful artificial intelligence. With a dead man riding shotgun and Molly, a mirror-eyed street-samurai, to watch his back, Case is ready for the adventure that upped the ante on an entire genre of fiction.<br><br>Neuromancer was the first fully-realized glimpse of humankind's digital future—a shocking vision that has challenged our assumptions about technology and ourselves, reinvented the way we speak and think, and forever altered the landscape of our imaginations.\"",
-        "notes": "Reccomended to me, and bought the second I heard beautiful prose meet my ears. Hope to start it once I'm done with The Secret History!"
+        "notes": "Reccomended to me, and bought the second I heard beautiful prose meet my ears. Hope to start it soon!"
     },
     "jonathan strange": {
         "title": "Jonathan Strange & Mr Norrell",
@@ -48,6 +48,16 @@ const books = {
         "pages": "544 pages",
         "summary": "\"1828. Robin Swift, orphaned by cholera in Canton, is brought to London by the mysterious Professor Lovell. There, he trains for years in Latin, Ancient Greek, and Chinese, all in preparation for the day he’ll enroll in Oxford University’s prestigious Royal Institute of Translation—also known as Babel. The tower and its students are the world's center for translation and, more importantly, magic. Silver-working—the art of manifesting the meaning lost in translation using enchanted silver bars—has made the British unparalleled in power, as the arcane craft serves the Empire's quest for colonization.<br><br>For Robin, Oxford is a utopia dedicated to the pursuit of knowledge. But knowledge obeys power, and as a Chinese boy raised in Britain, Robin realizes serving Babel means betraying his motherland. As his studies progress, Robin finds himself caught between Babel and the shadowy Hermes Society, an organization dedicated to stopping imperial expansion. When Britain pursues an unjust war with China over silver and opium, Robin must decide . . .<br><br>Can powerful institutions be changed from within, or does revolution always require violence?\"",
         "notes": "It's also been sitting on my bookshelf for years lol"
+    },
+    "scorpion deep": {
+        "title": "Scorpion Deep",
+        "img": "resources/books/scorpiondeep.jpg",
+        "alt": "scorpeon deep book cover",
+        "author": "C. G. Drews",
+        "genre": "Horror, Fantasy, Queer",
+        "pages": "352 pages",
+        "summary": "\"The only thing Jonathan Covey wants from the gloomy, moldering isle of Kelcarrow is to leave it. Summer is ending, and his friends are looking forward to college on the mainland, unaware that Jonathan was not accepted to join them. He'll be left behind with nothing but the ocean's haunts and a rising dread of being abandoned.<br><br>In an act of wild desperation, Jonathan pays a tithe to Scorpion Deep, an eldritch sea god who many of the locals have dismissed as myth. He wants to forget the past, he wants to follow his friends, and most of all he wants to finally escape.<br><br>To his shock and horror, the ritual works—Scorpion Deep awakens. And despite his terror, Jonathan can't help but feel drawn toward the ageless entity that seems just as mutually obsessed with him. As scales start growing down his spine and Scorpion Deep's adoration of him turns bloody, Jonathan realizes the only way to end the nightmare is to destroy the monster one way or another.<br><br>But once a god has awoken, the only way to be free is to pay a price of blood.\"",
+        "notes": "So let's just say I saw a book on TikTok that was about an asexual main character who accidentally summons a sea god who becomes obsessed with him, and I ordered without looking any deeper (pun intended) into it. I was... surprised lol. Great book, but damn it REALLY caught me so off guard."
     }
 }
 

@@ -144,6 +144,10 @@ nav ul li a:hover {
     width: 20%;
     display: block;
 }
+#full-container {
+    width: 100%;
+    display: block;
+}
 
 #pfp {
     width: 100%;
@@ -245,6 +249,29 @@ summary {
 .featuredbook a {
     color: #0a0106;
 }
+
+/*///////////////////////////////////////////////////////
+    // The Little Daily and Daily Receipts \\ 
+///////////////////////////////////////////////////////*/
+.thelittledaily, .dailyreceipts {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-top: 5px dotted var(--medium-green);
+    margin-top: 10px;
+    padding: 10px 0px;
+}
+.thelittledaily img {
+    padding: 10px;
+    width: 300px;
+}
+.dailyreceipts img {
+    padding: 10px;
+    width: 250px;
+}
+
 /*///////////////////////////////////////////////////////
     // Portfolio \\ 
 ///////////////////////////////////////////////////////*/
