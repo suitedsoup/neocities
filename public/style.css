@@ -450,7 +450,6 @@ summary {
     letter-spacing: 0.1em;
     transition: all 0.4s ease;
 }
-
 .imagegallery-image img {
     object-fit: cover;
     width: 250px;
@@ -465,9 +464,48 @@ summary {
     transition: all 0.4s ease;
 }
 
+
+.imagegallery-book {
+    width: 175px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    letter-spacing: 0.06em;
+    transition: all 0.4s ease;
+}
+.imagegallery-book img {
+    object-fit: cover;
+    width: 150px;
+    height: 225px;
+    transition: all 0.4s ease;
+    border-radius: 4px;
+}
+.imagegallery-book img:hover {
+    object-fit: cover;
+    width: 160px;
+    height: 240px;
+    transition: all 0.4s ease;
+}
+
+
+.giftcard {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.giftcard img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
 .full-page {
     margin-left: 5%;
     margin-right: 5%;
+    width: 90%;
 }
 .full-page h2 {
     margin-bottom: 0px;
@@ -532,6 +570,19 @@ h2:target {
 @media (max-width: 1200px) {#left-container-small { width: 30%; }
     #middle-container-big {
         width: 60%;
+    }
+    .imagegallery {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow: scroll;
+        scrollbar-color: var(--dark-green) var(--light-green);
+        border-bottom: 5px dotted var(--medium-green);
+    }
+    .imagegallery img {
+        padding: 10px;
+    }
+    .imagegallery-book {
+        height: 260px;
     }
 }
 @media (max-width: 930px) {
