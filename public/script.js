@@ -52,12 +52,22 @@ const books = {
     "scorpion deep": {
         "title": "Scorpion Deep",
         "img": "resources/books/scorpiondeep.jpg",
-        "alt": "scorpeon deep book cover",
+        "alt": "scorpion deep book cover",
         "author": "C. G. Drews",
         "genre": "Horror, Fantasy, Queer",
         "pages": "352 pages",
         "summary": "\"The only thing Jonathan Covey wants from the gloomy, moldering isle of Kelcarrow is to leave it. Summer is ending, and his friends are looking forward to college on the mainland, unaware that Jonathan was not accepted to join them. He'll be left behind with nothing but the ocean's haunts and a rising dread of being abandoned.<br><br>In an act of wild desperation, Jonathan pays a tithe to Scorpion Deep, an eldritch sea god who many of the locals have dismissed as myth. He wants to forget the past, he wants to follow his friends, and most of all he wants to finally escape.<br><br>To his shock and horror, the ritual works—Scorpion Deep awakens. And despite his terror, Jonathan can't help but feel drawn toward the ageless entity that seems just as mutually obsessed with him. As scales start growing down his spine and Scorpion Deep's adoration of him turns bloody, Jonathan realizes the only way to end the nightmare is to destroy the monster one way or another.<br><br>But once a god has awoken, the only way to be free is to pay a price of blood.\"",
         "notes": "So let's just say I saw a book on TikTok that was about an asexual main character who accidentally summons a sea god who becomes obsessed with him, and I ordered without looking any deeper (pun intended) into it. I was... surprised lol. Great book, but damn it REALLY caught me so off guard."
+    },
+    "encyclopaedia of faeries": {
+        "title": "Emily Wilde's Encyclopaedia of Faeries",
+        "img": "resources/books/encyclopaediaoffaeries.jpg",
+        "alt": "emily wilde's encyclopaedia of faeries book cover",
+        "author": "Heather Fawcett",
+        "genre": "Fantasy, Romance, Historical Fiction",
+        "pages": "336 pages",
+        "summary": "\"Cambridge professor Emily Wilde is good at many things: She is the foremost expert on the study of faeries. She is a genius scholar and a meticulous researcher who is writing the world's first encyclopaedia of faerie lore. But Emily Wilde is not good at people. She could never make small talk at a party--or even get invited to one. And she prefers the company of her books, her dog, Shadow, and the Fair Folk to other people.<br><br>So when she arrives in the hardscrabble village of Hrafnsvik, Emily has no intention of befriending the gruff townsfolk. Nor does she care to spend time with another new arrival: her dashing and insufferably handsome academic rival Wendell Bambleby, who manages to charm the townsfolk, get in the middle of Emily's research, and utterly confound and frustrate her.<br><br>But as Emily gets closer and closer to uncovering the secrets of the Hidden Ones--the most elusive of all faeries--lurking in the shadowy forest outside the town, she also finds herself on the trail of another mystery: Who is Wendell Bambleby, and what does he really want? To find the answer, she'll have to unlock the greatest mystery of all--her own heart.\"",
+        "notes": "Funny story, this was actually last month's book club book, but I'm only just getting around to reading it now"
     }
 }
 
