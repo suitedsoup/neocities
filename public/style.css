@@ -1,10 +1,14 @@
 @import url("https://use.typekit.net/xsm3dxa.css");
 
 :root {
-    --light-green: #d8e9d3;
+    /*--light-green: #d8e9d3;
     --dark-green: #294c30;
     --desat-green: #bac9bd;
-    --medium-green: #668f77;
+    --medium-green: #668f77;*/
+    --light-green: #e9ded3;
+    --dark-green: #4c3629;
+    --desat-green: #c9bfba;
+    --medium-green: #8f7c66;
 }
 
 h1, h2, h3, h4, details {
@@ -29,11 +33,30 @@ a:hover {
 }
 body {
   background-color: var(--medium-green); /*#1d0b00;*/
-  background-image: url("resources/dotbackground.png");
+  background-image: url("resources/brownbackground.png");
   background-size: 150px;
   background-repeat: repeat;
   color: black;
   font-family: Verdana;
+}
+ul {
+    list-style-type: none;
+    padding: 5px;
+    margin: 0px;
+}
+ul li {
+    padding: 5px;
+}
+ul li a {
+    color: var(--medium-green);
+    transition: all 0.25s;
+}
+ul li a:hover {
+    color: var(--dark-green);
+    border-bottom: 4px solid var(--dark-green);
+    letter-spacing: 0.1em;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 
@@ -60,6 +83,9 @@ nav ul {
     justify-content: center;
     padding: 0px 30px;
     margin: 0px;
+}
+nav ul li {
+    padding: 5px;
 }
 nav ul li a {
     display: block;
@@ -106,6 +132,8 @@ nav ul li a:hover {
 }
 #pagebanner {
     width: 100%;
+    height: 20em;
+     object-fit: cover;
     border-radius: 150px 150px 0px 0px;
 }
 
